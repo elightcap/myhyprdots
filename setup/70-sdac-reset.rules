@@ -1,0 +1,3 @@
+# Let the logged-in user reset the AudioQuest/Grace Design SDAC without sudo
+# (used by hypridle after the monitor wakes; the DAC sits on the monitor's USB hub).
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="21b4", ATTR{idProduct}=="0144", TAG+="uaccess"

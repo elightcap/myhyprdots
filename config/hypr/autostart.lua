@@ -5,6 +5,8 @@ hl.on("hyprland.start", function()
   hl.exec_cmd("mako")
   hl.exec_cmd("hyprpaper")
   hl.exec_cmd("hypridle")
+  -- leaving AI mode (SUPER + SHIFT + A): Strata back to desktop mode; does nothing when AI mode is off
+  hl.exec_cmd(os.getenv("HOME") .. "/.local/bin/ai-mode off")
   hl.exec_cmd("swayosd-server")
   hl.exec_cmd("wl-paste --type text --watch cliphist store")
   hl.exec_cmd("wl-paste --type image --watch cliphist store")

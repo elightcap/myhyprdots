@@ -32,6 +32,7 @@ bind("SUPER + SHIFT + M", "Music", hl.dsp.exec_cmd("spotify", { workspace = "4" 
 bind("SUPER + SHIFT + G", "Signal", "signal-desktop")
 bind("SUPER + SHIFT + SLASH", "Passwords", "1password")
 bind("SUPER + SHIFT + T", "Activity (btop)", panel("tui.float", "btop"))
+bind("SUPER + SHIFT + A", "AI mode: log out, the whole GPU to Strata", os.getenv("HOME") .. "/.local/bin/ai-mode on")
 
 -- Panels
 bind("SUPER + CTRL + A", "Audio", panel("tui.float", "wiremix"))
@@ -43,6 +44,7 @@ bind("SUPER + ESCAPE", "Power menu", scripts .. "/power-menu")
 bind("XF86PowerOff", "Power menu", scripts .. "/power-menu")
 bind("SUPER + CTRL + L", "Lock screen", "loginctl lock-session")
 bind("SUPER + SHIFT + SPACE", "Toggle top bar", "pkill -SIGUSR1 waybar")
+bind("SUPER + CTRL + R", "Reload Hyprland and restart top bar", scripts .. "/refresh")
 bind("SUPER + CTRL + SPACE", "Next wallpaper", scripts .. "/wallpaper next")
 bind("SUPER + CTRL + W", "Wallpaper picker", scripts .. "/wallpaper-picker")
 

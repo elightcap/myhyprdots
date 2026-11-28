@@ -1,6 +1,16 @@
 -- Apps don't get to maximize themselves; tiling decides.
 hl.window_rule({ name = "suppress-maximize", match = { class = ".*" }, suppress_event = "maximize" })
 
+-- Chromium doesn't get to pull focus or switch workspace when a tab activates,
+-- and keeps rendering off-screen, so pincer's browser tools can screenshot and
+-- scroll it on a workspace you aren't looking at.
+hl.window_rule({
+  name = "chromium-background",
+  match = { class = "^chromium$" },
+  suppress_event = "activate activatefocus",
+  render_unfocused = true,
+})
+
 -- Stop invisible XWayland drag helpers from taking focus.
 hl.window_rule({
   name = "fix-xwayland-drags",

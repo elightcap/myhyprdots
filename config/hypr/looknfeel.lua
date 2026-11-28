@@ -42,7 +42,9 @@ hl.config({
     },
   },
   animations = { enabled = true },
-  dwindle = { preserve_split = true, force_split = 2 },
+  -- Tiles on the 3840x1600 monitor alternate between ~2.47:1 and ~1.24:1 as they
+  -- halve. A multiplier between those makes every split flip direction.
+  dwindle = { preserve_split = true, force_split = 2, split_width_multiplier = 1.7 },
   scrolling = { column_width = 0.49 },
   master = { new_status = "master" },
   misc = {
